@@ -1,2 +1,2 @@
-# lista-inteligente.html
+# lista-inteligente
 Politica de privacidade
